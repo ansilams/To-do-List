@@ -1,0 +1,121 @@
+html {
+	box-sizing: border-box;
+}
+
+body {
+	background: #aa0bff;
+	color: rgb(255, 255, 255);
+	min-width: 100vw;
+	display: flex;
+	justify-content: center;
+}
+
+.App {
+	text-align: center;
+}
+.Sura {
+	display: flex;
+	justify-content: center;
+	padding: 10%;
+	align-content: center;
+}
+main {
+	border-radius: 6px;
+	background: #333446;
+	color: white;
+	margin: 50px auto;
+	padding: 32px;
+}
+
+.card {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background: linear-gradient(
+		90deg,
+		rgb(255, 177, 43) 0%,
+		rgba(255, 84, 17, 1) 100%
+	);
+	padding: 8px 16px;
+	border-radius: 6px;
+	width: 350px;
+}
+.card p {
+	overflow: auto;
+	margin-left: 10px;;
+}
+
+.card:nth-child(4n + 1) {
+	background: linear-gradient(90deg, #2858d1 0%, rgb(29, 0, 250) 100%);
+}
+
+.card:nth-child(4n + 2) {
+	background: linear-gradient(
+		90deg,
+		rgb(255, 0, 242) 0%,
+		rgba(250, 0, 135, 1) 100%
+	);
+}
+
+.card:nth-child(4n + 3) {
+	background: linear-gradient(
+		90deg,
+		rgba(20, 159, 255, 1) 0%,
+		rgba(17, 122, 255, 1) 100%
+	);
+}
+
+button {
+	border: none;
+	border-radius: 4px;
+	height: fit-content;
+	padding: 6px 8px;
+	cursor: pointer;
+}
+
+.tasks {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 10px;
+}
+
+form {
+	width: 100%;
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	margin: 10px;
+}
+.counterBtn {
+	background-color: rgba(187, 187, 187, 0.511);
+	margin-left: 20px;
+	box-shadow: 5px 5px 3px rgb(34, 34, 34);
+}
+
+input {
+	border: none;
+	border-radius: 6px;
+	padding: 16px;
+}
+
+.navbar a {
+	color: white;
+	background-color: #27005d;
+	padding: 8px 16px;
+	margin: 8px;
+	border-radius: 6px;
+}
+.login {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.login button {
+	color: #27005d;
+	background-color: white;
+	padding: 8px 16px;
+	margin: 8px;
+	border-radius: 6px;
+}
